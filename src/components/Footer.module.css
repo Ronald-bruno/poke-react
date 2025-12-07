@@ -1,0 +1,40 @@
+/* src/components/Layout/Footer.module.css */
+
+.pokeballFooter {
+    background-color: white; 
+    color: var(--cor-texto-escuro); 
+    /* Linha preta (como a divisória de uma Pokebola) */
+    border-top: 5px solid var(--cor-texto-escuro); 
+    padding: 15px 0;
+    text-align: center;
+    margin-top: auto;
+    width: 100%; 
+}
+
+.footerContent {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; /* Padrão: Espaça o copyright e "Feito com React" */
+    font-size: 0.9rem;
+    padding: 0 10px; /* Garante um pequeno padding lateral */
+}
+
+
+/* ---------------------------------------------------------------------- */
+/* AJUSTE RESPONSIVO: CELULARES E TELAS MÉDIAS (Max 768px) */
+@media (max-width: 768px) {
+    
+    .footerContent {
+        flex-direction: column; /* ESSENCIAL: Empilha os itens verticalmente */
+        text-align: center; /* Centraliza o texto */
+        gap: 5px; /* Adiciona um pequeno espaço entre os textos empilhados */
+        padding: 0 20px; /* Garante que haja espaço lateral seguro */
+    }
+    
+    .pokeballFooter {
+        /* Garante que o padding vertical seja suficiente */
+        padding: 10px 0; 
+    }
+}

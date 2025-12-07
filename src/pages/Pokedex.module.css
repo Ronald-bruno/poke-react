@@ -1,0 +1,124 @@
+/* src/pages/Pokedex.module.css */
+
+.pokedexSection {
+    padding: 40px 0;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.mainTitle {
+    color: var(--cor-pokemon-azul); 
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+.dataCard {
+    background-color: white; 
+    border: 4px solid var(--cor-pokemon-vermelho);
+    border-radius: 15px; 
+    
+    /* MANTIDO: Padding lateral de 40px */
+    padding: 30px 40px; 
+    
+    text-align: left;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.cardHeader {
+    color: var(--cor-pokemon-vermelho);
+    border-bottom: 2px solid var(--cor-pokemon-amarelo);
+    padding-bottom: 5px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+
+.pokemonInfo {
+    display: flex;
+    gap: 30px; 
+    align-items: flex-start;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid var(--cor-fundo-claro); 
+}
+
+.pokemonImage {
+    width: 150px; 
+    height: auto;
+    object-fit: contain;
+    padding: 10px;
+    border: 1px solid var(--cor-pokemon-azul);
+    border-radius: 10px;
+    background-color: var(--cor-fundo-claro); 
+    /* Reduz a flexibilidade para manter o tamanho fixo */
+    flex-shrink: 0; 
+}
+
+/* Estilos para a Lista de Dados (CORRIGIDO) */
+.dataList {
+    list-style: none;
+    padding-left: 0; 
+    margin-top: 10px;
+    /* NOVO: Garante que a lista ocupe o espaço restante */
+    flex-grow: 1; 
+}
+
+.dataList li {
+    padding: 8px 0;
+    font-size: 1.1rem;
+    border-bottom: 1px solid #eee;
+    /* NOVO: Força o display Flex para alinhar o rótulo e o valor */
+    display: flex; 
+    /* AJUSTE: Remove margens internas que causam desalinhamento */
+    margin-left: 0; 
+}
+
+.dataList li:last-child {
+    border-bottom: none;
+}
+
+.dataLabel {
+    font-weight: bold; 
+    color: var(--cor-texto-escuro);
+    /* NOVO: Alinhamento e largura revisados para Flex */
+    width: 150px; /* Largura do rótulo */
+    margin-right: 15px;
+    text-align: left; /* Garante que o rótulo se alinha à esquerda */
+    flex-shrink: 0; /* Impede que o rótulo encolha */
+}
+
+.alertText {
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px dashed var(--cor-pokemon-azul);
+    background-color: var(--cor-fundo-claro);
+    font-style: italic;
+    font-size: 0.95rem;
+}
+
+/* AJUSTE RESPONSIVO */
+@media (max-width: 768px) {
+    .pokemonInfo {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    /* AJUSTE: Lista alinhada no centro em telas menores */
+    .dataList {
+        padding-left: 0; 
+    }
+    .dataList li {
+        justify-content: space-between; 
+        padding: 8px 10px; /* Adiciona padding lateral na li para telas pequenas */
+    }
+    .dataLabel {
+        width: auto;
+        text-align: left;
+    }
+}

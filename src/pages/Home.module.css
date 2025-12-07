@@ -1,0 +1,45 @@
+/* src/pages/Home.module.css */
+
+.hero {
+    /* REMOVIDAS: Propriedades que criavam a caixa (background, border, box-shadow) */
+    
+    padding: 60px 20px; 
+    text-align: center;
+    margin: 0 auto; 
+    width: 100%; 
+    max-width: 1000px;
+    
+    position: relative; /* Mantido para posicionar a imagem */
+}
+
+.mainTitle {
+    color: var(--cor-pokemon-vermelho); 
+    font-size: 3rem;
+    margin-bottom: 30px; 
+    text-transform: uppercase;
+    text-shadow: 2px 2px 3px var(--cor-texto-escuro); 
+    z-index: 2; 
+    position: relative; 
+}
+
+/* Estilo para o container da imagem da Professora */
+.professorImage {
+    /* Mude o caminho abaixo para onde sua imagem está salva */
+    background-image: url('../assets/Prof_Juniper.png'); 
+    background-size: contain; 
+    background-repeat: no-repeat;
+    background-position: center bottom; 
+    
+    height: 400px; 
+    width: 100%;
+    margin-bottom: 20px;
+    opacity: 0.8; 
+}
+
+.inner p {
+    color: var(--cor-texto-escuro);
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 20px auto;
+    padding-bottom: 20px;
+}

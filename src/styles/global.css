@@ -1,0 +1,16 @@
+/* Seu arquivo CSS Global (ex: index.css) */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  
+  /* ESSENCIAL: Impede que o conteúdo transborde horizontalmente, eliminando a barra de rolagem lateral */
+  overflow-x: hidden; 
+  
+  /* Boa prática para garantir que o body ocupe 100% da largura */
+  width: 100%;
+}

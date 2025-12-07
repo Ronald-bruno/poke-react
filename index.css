@@ -1,0 +1,43 @@
+/*
+  =============================================
+  RESET BÁSICO E ESTILOS GLOBAIS - TEMA POKÉMON
+  =============================================
+*/
+
+:root {
+  /* Definição das variáveis de cores do tema Pokémon */
+  --cor-pokemon-vermelho: #CC0000; /* Vermelho Pokeball */
+  --cor-pokemon-amarelo: #FFDE00; /* Amarelo Pikachu (Para destaque) */
+  --cor-pokemon-azul: #3B5BA2; /* Azul da UI clássica */
+  --cor-texto-escuro: #333; 
+  --cor-fundo-claro: #f4f4f4; /* Fundo cinza claro */
+  --fonte-principal: Arial, sans-serif;
+}
+
+/* Remove margens e paddings padrão */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}
+
+/* Estilo global para o corpo da página */
+body {
+  font-family: var(--fonte-principal);
+  color: var(--cor-texto-escuro);
+  line-height: 1.6;
+  background-color: var(--cor-fundo-claro); 
+}
+
+/* Estilo para a div raiz onde o React é injetado */
+#root {
+  min-height: 100vh; /* Ocupa a altura total da viewport */
+  display: flex;
+  flex-direction: column; /* Organiza Navbar, main e Footer em coluna */
+}
+
+/* 🚩 ESSENCIAL para fixar o Footer no final */
+main {
+  flex-grow: 1; /* Permite que a área principal ocupe todo o espaço restante */
+  padding: 20px; /* Adiciona um respiro nas laterais e no topo/fundo */
+}

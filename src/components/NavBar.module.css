@@ -1,0 +1,94 @@
+/* src/components/Layout/Navbar.module.css */
+
+.pokeballHeader {
+    background-color: var(--cor-pokemon-vermelho);
+    padding: 15px 0;
+    position: relative; 
+    display: flex;
+    justify-content: center;
+    z-index: 100;
+}
+
+.navLinks {
+    width: 90%;
+    max-width: 1000px;
+    display: flex; /* Padrão: Links lado a lado */
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+    margin: 0; /* Garante que não haja margem externa empurrando o conteúdo */
+    padding: 0; /* Garante que não haja padding empurrando o conteúdo */
+}
+
+.navItem {
+    color: white; 
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 5px 10px;
+    text-transform: uppercase;
+    transition: color 0.3s;
+    /* Adicionado: Impede que o texto force uma largura mínima além da necessária */
+    white-space: nowrap; 
+}
+
+.navItem:hover {
+    color: var(--cor-pokemon-amarelo); 
+}
+
+/* Estilo para a Pokeball: O Círculo Central */
+.pokeballCenter {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: white;
+    border: 6px solid var(--cor-texto-escuro);
+    box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.2);
+    z-index: 10; 
+}
+
+/* Linha preta que divide o topo e o corpo */
+.pokeballTopLine {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background-color: var(--cor-texto-escuro); 
+}
+
+/* Estilo do NavLink ativo */
+.navItem.active {
+    color: var(--cor-pokemon-amarelo);
+    border-bottom: 2px solid var(--cor-pokemon-amarelo);
+}
+
+/* ---------------------------------------------------------------------- */
+/* AJUSTE RESPONSIVO: CELULARES E TELAS MÉDIAS (Max 768px) */
+@media (max-width: 768px) {
+    
+    /* 1. FAZ OS LINKS QUEBRAREM E SE EMPILHAREM */
+    .navLinks {
+        flex-wrap: wrap; /* ESSENCIAL: Permite que os itens quebrem para a próxima linha */
+        justify-content: center; /* Centraliza os links quando quebram */
+        padding: 0 10px; /* Garante um pequeno padding lateral mínimo */
+        width: 100%; /* Ocupa 100% da largura disponível */
+    }
+
+    /* 2. DA UM POUCO MAIS DE ESPAÇO PARA OS LINKS */
+    .navItem {
+        font-size: 1rem; /* Reduz levemente a fonte para economizar espaço */
+        margin: 5px 8px; /* Adiciona margem entre os links */
+        padding: 5px; /* Reduz o padding interno */
+    }
+    
+    /* 3. AJUSTE O CONTAINER PRINCIPAL */
+    .pokeballHeader {
+        /* Garante que o padding não seja muito grande, impedindo a rolagem horizontal */
+        padding: 15px 10px; 
+    }
+}

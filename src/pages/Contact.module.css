@@ -1,0 +1,90 @@
+/* src/pages/Contact.module.css */
+
+.contactSection {
+    padding: 40px 0;
+    background-color: var(--cor-fundo-claro); 
+    min-height: 70vh;
+}
+
+.container {
+    max-width: 650px; /* Mais estreito para focar no formulário */
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.mainTitle {
+    color: var(--cor-pokemon-azul); 
+    font-size: 2.8rem;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+/* Estilo do Cartão Principal de Conteúdo */
+.card {
+    background-color: white; 
+    border: 3px solid var(--cor-pokemon-vermelho); /* Borda Vermelha */
+    border-radius: 10px; 
+    padding: 30px;
+    text-align: left;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+    color: var(--cor-pokemon-vermelho); 
+    border-bottom: 2px solid var(--cor-pokemon-amarelo); 
+    padding-bottom: 5px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+}
+
+/* Estilos do Formulário */
+.contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Espaço entre os campos */
+    margin-top: 20px;
+}
+
+.label {
+    font-weight: bold;
+    color: var(--cor-texto-escuro);
+    margin-bottom: 5px;
+    margin-top: 10px;
+}
+
+.input, .select, .textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-sizing: border-box; 
+    transition: border-color 0.3s;
+}
+
+.input:focus, .select:focus, .textarea:focus {
+    border-color: var(--cor-pokemon-azul); /* Foco em azul */
+    outline: none;
+}
+
+.textarea {
+    resize: vertical; /* Permite redimensionamento vertical */
+}
+
+.submitButton {
+    background-color: var(--cor-pokemon-azul); /* Botão Azul */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.submitButton:hover {
+    background-color: var(--cor-pokemon-vermelho); /* Hover Vermelho */
+}

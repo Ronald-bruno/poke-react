@@ -1,0 +1,106 @@
+/* src/pages/Community.module.css */
+
+.communitySection {
+    padding: 40px 0;
+    /* Usamos um fundo levemente cinza para dar destaque ao cartão */
+    background-color: var(--cor-fundo-claro); 
+    min-height: 70vh; /* Garante que a seção ocupe a maior parte da tela */
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.mainTitle {
+    color: var(--cor-pokemon-vermelho); /* Título principal em vermelho */
+    font-size: 2.8rem;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+/* Estilo do Cartão Principal de Conteúdo */
+.card {
+    background-color: white; 
+    border: 3px solid var(--cor-pokemon-azul); /* Borda Azul */
+    border-radius: 10px; 
+    padding: 30px;
+    text-align: left;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+    color: var(--cor-pokemon-azul); /* Cabeçalho da seção em azul */
+    border-bottom: 2px solid var(--cor-pokemon-amarelo); /* Linha amarela */
+    padding-bottom: 5px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+}
+
+/* Estilos para a Lista de Recursos */
+.resourceList {
+    list-style: none; /* Remove bolinhas */
+    padding-left: 0;
+    margin-top: 15px;
+}
+
+.resourceList li {
+    padding: 12px 0;
+    font-size: 1.1rem;
+    border-bottom: 1px solid #eee;
+    display: flex; /* Mantido para telas grandes */
+    align-items: flex-start;
+}
+
+.resourceList li:before {
+    /* Adiciona um pequeno ícone temático (como um ponto de exclamação) */
+    content: "⚡"; 
+    margin-right: 15px;
+    color: var(--cor-pokemon-vermelho);
+    font-size: 1.2rem;
+    line-height: 1;
+}
+
+.resourceList li:last-child {
+    border-bottom: none;
+}
+
+.label {
+    font-weight: bold; 
+    color: var(--cor-texto-escuro);
+    margin-right: 8px;
+    flex-shrink: 0; 
+}
+
+
+/* AJUSTE RESPONSIVO FINAL */
+@media (max-width: 768px) {
+    .mainTitle {
+        font-size: 2rem; /* Reduz o tamanho do título principal */
+    }
+
+    .card {
+        padding: 20px; /* Reduz o padding interno do cartão */
+    }
+
+    /* ESSENCIAL: Faz o rótulo e o texto se empilharem em telas pequenas */
+    .resourceList li {
+        flex-direction: column; 
+        align-items: flex-start;
+        padding: 15px 0;
+    }
+
+    /* Faz o rótulo (texto em negrito) ocupar sua própria linha */
+    .label {
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    /* Ajuste para o ícone temático */
+    .resourceList li:before {
+        margin-right: 10px;
+    }
+}
